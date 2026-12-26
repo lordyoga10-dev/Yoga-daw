@@ -1,0 +1,6 @@
+{
+  "name": "Vokara Studio",
+  "description": "DAW vokal mobile untuk Android lengkap dengan vocal tuning, noise gate, harmony, delay, reverb, rekaman multi-track, dan pemutar YouTube di dalam aplikasi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
