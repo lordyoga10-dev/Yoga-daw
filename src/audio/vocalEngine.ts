@@ -9,7 +9,7 @@ type MeterCallback = (snapshot: LiveMeterSnapshot) => void;
 type RecordCompleteCallback = (trackId: string, buffer: AudioBuffer, peaks: number[]) => void;
 
 /**
- * Complete real-time Web Audio vocal engine for Vokara Studio.
+ * Complete real-time Web Audio vocal engine for yoga99music.
  * Graph:
  *   [Mic Input / Demo Vocal / Vocal Track Playback]
  *      -> vocalInputBus

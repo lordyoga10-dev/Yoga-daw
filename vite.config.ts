@@ -15,8 +15,8 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
           id: '/',
-          name: 'Vokara Studio — DAW Vokal',
-          short_name: 'Vokara',
+          name: 'yoga99music — DAW Vokal',
+          short_name: 'yoga99music',
           description: 'DAW vokal mobile untuk Android dengan vocal tuning, noise gate, harmony, delay, reverb, dan pemutar YouTube.',
           theme_color: '#0F1115',
           background_color: '#0F1115',

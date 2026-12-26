@@ -387,7 +387,7 @@ export default function App() {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `vokara-mix-${new Date().toISOString().slice(0, 10)}.wav`;
+      a.download = `yoga99music-mix-${new Date().toISOString().slice(0, 10)}.wav`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -458,7 +458,7 @@ export default function App() {
           onClick={() => setActiveTab('studio')}
           className="text-base font-bold tracking-tight text-white whitespace-nowrap shrink-0 sm:text-lg cursor-pointer"
         >
-          Vokara Studio
+          yoga99music
         </button>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-slate-400">

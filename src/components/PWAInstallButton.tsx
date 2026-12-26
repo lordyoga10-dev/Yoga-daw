@@ -46,7 +46,7 @@ export function PWAInstallButton({ compact = false }: { compact?: boolean }) {
               <div className="flex items-center gap-2.5">
                 <Smartphone className="h-5 w-5 text-amber-400" />
                 <h2 id="pwa-guide-title" className="text-base font-semibold">
-                  Instal Vokara Studio
+                  Instal yoga99music
                 </h2>
               </div>
               <button
@@ -63,13 +63,13 @@ export function PWAInstallButton({ compact = false }: { compact?: boolean }) {
               <ol className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-300">
                 <li>1. Ketuk ikon <strong>Bagikan (Share)</strong> di bilah bawah Safari.</li>
                 <li>2. Gulir ke bawah lalu pilih <strong>Tambahkan ke Layar Utama</strong>.</li>
-                <li>3. Buka Vokara Studio dari layar utama untuk tampilan layar penuh.</li>
+                <li>3. Buka yoga99music dari layar utama untuk tampilan layar penuh.</li>
               </ol>
             ) : (
               <ol className="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-300">
                 <li>1. Buka menu browser Android (ikon titik tiga <strong>⋮</strong> di kanan atas).</li>
                 <li>2. Pilih <strong>Tambahkan ke layar utama</strong> atau <strong>Instal aplikasi</strong>.</li>
-                <li>3. Vokara Studio akan berjalan seperti aplikasi Android mandiri dengan akses mikrofon penuh.</li>
+                <li>3. yoga99music akan berjalan seperti aplikasi Android mandiri dengan akses mikrofon penuh.</li>
               </ol>
             )}
 
